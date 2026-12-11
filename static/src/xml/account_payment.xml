@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="tha_account_outstanding_voucher.AccountPaymentField"
+       t-inherit="account.AccountPaymentField"
+       t-inherit-mode="extension">
+        <xpath expr="//a[contains(@class, 'open_account_move')]" position="attributes">
+            <attribute name="class" add="tha_outstanding_voucher_number"/>
+        </xpath>
+    </t>
+</templates>
