@@ -3,8 +3,9 @@
     <t t-name="tha_account_outstanding_voucher.AccountPaymentField"
        t-inherit="account.AccountPaymentField"
        t-inherit-mode="extension">
-        <xpath expr="//a[contains(@class, 'open_account_move')]" position="attributes">
-            <attribute name="class" add="tha_outstanding_voucher_number"/>
+        <xpath expr="//a[hasclass('open_account_move')]" position="attributes">
+            <attribute name="style">padding-inline-start: 0; width: 100%; text-align: start; white-space: normal; overflow-wrap: anywhere;</attribute>
+            <attribute name="t-out">line.tha_voucher_number &amp;&amp; line.tha_voucher_number !== line.journal_name ? line.tha_voucher_number + ' — ' + line.journal_name : line.journal_name</attribute>
         </xpath>
     </t>
 </templates>
